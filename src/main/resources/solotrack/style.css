@@ -1,0 +1,18 @@
+.root { -fx-font-family: "Arial"; -fx-font-size: 13px; -fx-background-color: #f1f3f7; -fx-text-fill: #263349; }
+.toolbar { -fx-background-color: white; -fx-padding: 12px 24px; -fx-border-color: transparent transparent #dbe1ea transparent; }
+.brand { -fx-font-size: 27px; -fx-font-weight: bold; -fx-text-fill: #243a5e; }
+.muted { -fx-text-fill: #65718a; -fx-font-size: 12px; }
+.card { -fx-padding: 12px; -fx-background-color: white; -fx-background-radius: 10px; -fx-border-radius: 10px; -fx-border-color: #dce2ec; }
+.heading { -fx-font-size: 20px; -fx-font-weight: bold; }
+.average { -fx-font-size: 24px; -fx-text-fill: #245f4a; -fx-font-weight: bold; }
+.section-title { -fx-font-weight: bold; -fx-text-fill: #65718a; }
+.button { -fx-background-color: #e9edf4; -fx-text-fill: #263349; -fx-background-radius: 6px; -fx-padding: 9px 13px; -fx-cursor: hand; }
+.button:hover { -fx-background-color: #dce4ef; }
+.button.primary { -fx-background-color: #274f82; -fx-text-fill: white; }
+.button.primary:hover { -fx-background-color: #1d3d66; }
+.text-field, .choice-box { -fx-background-color: #fafbfc; -fx-border-color: #cbd4e2; -fx-border-radius: 5px; -fx-background-radius: 5px; }
+.text-field { -fx-padding: 8px; }
+.list-view, .table-view { -fx-border-color: #dce2ec; -fx-background-color: white; }
+.table-view .column-header { -fx-background-color: #edf1f6; -fx-pref-height: 34px; }
+.table-row-cell { -fx-cell-size: 34px; }
+.list-cell { -fx-padding: 10px; }
