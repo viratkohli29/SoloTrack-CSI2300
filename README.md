@@ -73,6 +73,17 @@ The application starts empty; it does not silently load a previous file. For a q
 - [Presentation and demo guide](docs/Demo_Guide.md) ([PDF](docs/Demo_Guide.pdf))
 - [Test results and limitations](docs/Testing.md)
 
+## Final presentation submission
+
+Prof. Yeddula approved a recorded presentation and requested the slides with the final submission.
+
+- [PowerPoint slides](presentation/SoloTrack_Presentation.pptx)
+- [PDF slides](presentation/SoloTrack_Presentation.pdf)
+- [Recording script](presentation/Recording_Script.md) ([PDF](presentation/Recording_Script.pdf))
+- [Submission checklist](docs/Submission_Checklist.md)
+
+The narrated recording is pending. Its viewing link will be added after recording and upload. The optional peer-grading sheet will be submitted privately through Moodle after watching the classmates' recordings.
+
 ## Test
 
 ```sh
